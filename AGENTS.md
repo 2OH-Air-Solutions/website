@@ -17,7 +17,8 @@
 - Contact details, hours, and towns are in src/data/business.ts and must match business-facts.md.
 - If a request needs a fact that isn't there, stop and ask in the issue or PR.
 - Specific things the owner has said must NOT appear: prices, years in business or house counts,
-  the owner's personal name, licenses/registrations/certifications, brand names of products,
+  the owner's personal name, licenses/registrations/certifications (except the contractor
+  registration number in business-facts.md, which the owner wants shown in the footer), brand names of products,
   any claim that we do blower door testing, any claim that we install insulation, and any
   promise that every house reaches 2.0 ACH (targets vary per project).
 
