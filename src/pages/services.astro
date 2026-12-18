@@ -8,6 +8,12 @@ import pipe from '../assets/photos/pipe-penetration-closeup.jpg';
 import pipeSill from '../assets/photos/pipe-penetration-sealed-sill.jpg';
 import plumbing from '../assets/photos/plumbing-floor-penetrations.jpg';
 import attic from '../assets/photos/attic-duct-boot-foam.jpg';
+import lightBefore from '../assets/photos/before-after-light-before.jpg';
+import lightAfter from '../assets/photos/before-after-light-after.jpg';
+import boxBefore from '../assets/photos/before-after-box-before.jpg';
+import boxAfter from '../assets/photos/before-after-box-after.jpg';
+import pipesBefore from '../assets/photos/before-after-pipes-before.jpg';
+import pipesAfter from '../assets/photos/before-after-pipes-after.jpg';
 
 const gallery = [
   { src: seams, alt: 'Blue liquid-applied sealant over sheathing seams and along a top plate' },
@@ -15,6 +21,24 @@ const gallery = [
   { src: pipeSill, alt: 'Pipe sealed with gray sealant where it passes through framing' },
   { src: plumbing, alt: 'Plumbing penetrations through the floor sealed with foam' },
   { src: attic, alt: 'Foam sealing around a duct penetration' },
+];
+
+const pairs = [
+  {
+    name: 'Recessed light',
+    before: { src: lightBefore, alt: 'Recessed light housing in a drywall ceiling with an open gap around its edge' },
+    after: { src: lightAfter, alt: 'The same kind of recessed light housing with the gap around it sealed' },
+  },
+  {
+    name: 'Electrical box',
+    before: { src: boxBefore, alt: 'Electrical box in drywall with open gaps around the box' },
+    after: { src: boxAfter, alt: 'The same electrical box with the gaps around it sealed' },
+  },
+  {
+    name: 'Water lines',
+    before: { src: pipesBefore, alt: 'Red and blue water lines coming through drywall with open gaps around them' },
+    after: { src: pipesAfter, alt: 'The same water lines with the gaps around them sealed' },
+  },
 ];
 ---
 
@@ -67,6 +91,32 @@ const gallery = [
   </section>
 
   <section class="section">
+    <div class="wrap">
+      <h2>Before and after</h2>
+      <p class="ba-intro">Gaps around lights, boxes, and pipes that pass through the drywall, before and after sealing.</p>
+      <div class="ba-list">
+        {
+          pairs.map((p) => (
+            <figure class="ba">
+              <div class="ba-pair">
+                <div class="ba-shot">
+                  <Image src={p.before.src} alt={p.before.alt} widths={[360, 600]} sizes="(min-width: 760px) 300px, 50vw" />
+                  <span class="ba-tag">Before</span>
+                </div>
+                <div class="ba-shot">
+                  <Image src={p.after.src} alt={p.after.alt} widths={[360, 600]} sizes="(min-width: 760px) 300px, 50vw" />
+                  <span class="ba-tag ba-tag--after">After</span>
+                </div>
+              </div>
+              <figcaption>{p.name}</figcaption>
+            </figure>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mist">
     <div class="wrap grid grid--2">
       <div>
         <h2>Materials</h2>
@@ -92,7 +142,7 @@ const gallery = [
     </div>
   </section>
 
-  <section class="section section--mist">
+  <section class="section">
     <div class="wrap">
       <h2>Project photos</h2>
       <div class="gallery">
@@ -130,6 +180,54 @@ const gallery = [
     width: 100%;
     max-height: 460px;
     object-fit: cover;
+  }
+  .ba-intro {
+    margin: 0 0 24px;
+  }
+  .ba-list {
+    display: grid;
+    gap: 28px;
+  }
+  @media (min-width: 1000px) {
+    .ba-list {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .ba {
+    margin: 0;
+  }
+  .ba-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .ba-shot {
+    position: relative;
+  }
+  .ba-shot :global(img) {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius);
+    display: block;
+  }
+  .ba-tag {
+    position: absolute;
+    left: 8px;
+    top: 8px;
+    background: var(--navy, #0f2a44);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  .ba-tag--after {
+    background: var(--blue-dark, #1d6fa8);
+  }
+  .ba figcaption {
+    margin-top: 10px;
+    font-weight: 700;
   }
   .gallery {
     display: grid;

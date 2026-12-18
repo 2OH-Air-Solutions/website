@@ -19,6 +19,7 @@
 - Proposed defaults, owner to approve at sign-off (0.7):
   - Tone: plain and confident; builder sections more technical, homeowner sections simpler
   - Brand names: say "liquid-applied air barrier", don't name Sto
+  - Brand names showing in photos (labels on products, printing on drywall) are fine (owner, 2026-12-17). The rule is only about the site's text.
   - Search phrases: air sealing Spokane / Coeur d'Alene / Post Falls, new construction
     air sealing, blower door / ACH50, energy code air leakage (WA and Idaho)
 
