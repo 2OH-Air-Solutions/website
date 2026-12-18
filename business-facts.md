@@ -55,7 +55,7 @@
 - Hours: Monday–Friday, 7am–5pm (CONFIRMED: owner, 2026-11-16)
 
 ## Trust
-- WA contractor registration: not claimed. Do NOT mention. (owner, 2026-11-16)
+- Contractor registration number: 2OHAIAS747RW. Show it on the site (owner, 2026-12-17; replaces the earlier "do not mention"). The owner didn't say which state issued it, so the site shows it without a state name.
 - Idaho contractor registration: not claimed. Do NOT mention. (owner, 2026-11-16)
 - Insured and bonded (CONFIRMED: owner, 2026-11-16)
 - Certifications: none claimed. Do NOT mention. (owner, 2026-11-16)
