@@ -49,7 +49,7 @@ const redirect = new URL('/thank-you/', business.url).href;
               <option value="Pre-drywall">Pre-drywall (framing open)</option>
               <option value="Post-drywall">Post-drywall (drywall installed)</option>
               <option value="Pre- and post-drywall">Both pre- and post-drywall</option>
-              <option value="Drywall air sealing only">Drywall air sealing only</option>
+              <option value="Standalone drywall air sealing">Standalone drywall air sealing</option>
               <option value="Not sure">Not sure</option>
             </select>
           </div>
@@ -103,7 +103,7 @@ const redirect = new URL('/thank-you/', business.url).href;
     const stages: Record<string, string> = {
       'pre-drywall': 'Pre-drywall',
       'post-drywall': 'Post-drywall',
-      'drywall-air-sealing': 'Drywall air sealing only',
+      'drywall-air-sealing': 'Standalone drywall air sealing',
     };
     const picked = stages[new URLSearchParams(location.search).get('service') ?? ''];
     const stageSelect = form.querySelector('#stage') as HTMLSelectElement | null;
