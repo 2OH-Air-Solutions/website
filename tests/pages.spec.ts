@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 const pages = ['/', '/services/', '/about/', '/contact/', '/privacy/'];
 
 for (const path of pages) {
-  test(`${path} has one H1, a title, a description, a canonical URL, and the phone number`, async ({ page }) => {
+  test(`${path} has one H1, a title, a description, a canonical URL, the phone number, and the contractor number`, async ({ page }) => {
     const res = await page.goto(path);
     expect(res?.status()).toBe(200);
     await expect(page.locator('h1')).toHaveCount(1);
@@ -15,5 +15,6 @@ for (const path of pages) {
     expect(desc!.length).toBeLessThanOrEqual(155);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /^https:\/\/2ohairsolutions\.com\//);
     await expect(page.locator('a[href="tel:+15099038595"]').first()).toBeVisible();
+    await expect(page.locator('footer')).toContainText('Contractor # 2OHAIAS747RW');
   });
 }

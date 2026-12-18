@@ -17,6 +17,7 @@ export const business = {
     idaho: ["Coeur d'Alene", 'Post Falls', 'Hayden', 'Rathdrum'],
   },
   regionShort: 'Spokane and North Idaho',
+  contractorNumber: '2OHAIAS747RW',
 } as const;
 
 export const allTowns = [...business.towns.washington, ...business.towns.idaho];
