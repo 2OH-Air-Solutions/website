@@ -8,6 +8,12 @@
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   },
+  // The real web address. Cloudflare creates the DNS records for these itself.
+  "routes": [
+    { "pattern": "2ohairsolutions.com", "custom_domain": true },
+    { "pattern": "www.2ohairsolutions.com", "custom_domain": true }
+  ],
+  // The test address (2ohair-site.2ohair.workers.dev) stays on for now.
   "workers_dev": true,
   "preview_urls": true,
   "previews": {}
