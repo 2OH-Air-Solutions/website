@@ -32,6 +32,8 @@ Passwords are never stored in this project. Sign in to each account yourself.
 - Settings are in `wrangler.jsonc`.
 - Real addresses: `2ohairsolutions.com` and `www.2ohairsolutions.com` (attached as Worker custom domains;
   Cloudflare manages their DNS records automatically).
+- A Cloudflare redirect rule (Rules → Redirect Rules, "www to bare domain") sends www.2ohairsolutions.com
+  to 2ohairsolutions.com, keeping the page path.
 - Test address: https://2ohair-site.2ohair.workers.dev (the account's workers.dev subdomain is `2ohair`).
   Pages there point search engines to the real address, so it doesn't compete in Google.
 - Each pull request gets its own preview at `https://pr-<number>-2ohair-site.2ohair.workers.dev`, marked
@@ -87,3 +89,4 @@ Repository variable: `INDEXNOW` (not set). Set it to `on` to tell Bing and other
 - 2026-11-18: Hosting on Cloudflare Workers, automatic checks and publishing, branch protection (PR #1).
 - 2026-12-21: Domain moved to Cloudflare DNS (nameservers switched at Squarespace). Website attached to
   2ohairsolutions.com and www.2ohairsolutions.com. This page written.
+- 2026-12-21: Old Squarespace website records removed; www now redirects to 2ohairsolutions.com. Site live.
